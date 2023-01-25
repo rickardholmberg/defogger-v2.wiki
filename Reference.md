@@ -2,4 +2,4 @@ This repository aims to replicate most of what was done in [defogger for DCS-800
 
 Good links:
 
-* [https://tsd.dlink.com.tw/] - Select “DCS” and “8000LHV2”. Has firmware, GPL and links to get GPL for stuff that’s not there.
+* [Taiwanese DLink support page](https://tsd.dlink.com.tw/) - Select “DCS” and “8000LHV2”. Has firmware, GPL and links to get GPL for stuff that’s not there.
