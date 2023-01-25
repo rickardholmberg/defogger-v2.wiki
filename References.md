@@ -1,1 +1,3 @@
 This repository is for updating the instructions at https://github.com/bmork/defogger/blob/master/dcs8000lh.md for the successor, DCS-8000LHV2.
+
+It is extremely similar to the DCS-8000LV, but unfortunately, some of the bugs have been fixed. Most annoyingly, the “set admin password” shell injection bug has been fixed, and the boot password for the current firmware (1.05.03) is not readily available. 
