@@ -1,0 +1,1 @@
+This repository is for updating the instructions at https://github.com/bmork/defogger/blob/master/dcs8000lh.md for the successor, DCS-8000LHV2.
